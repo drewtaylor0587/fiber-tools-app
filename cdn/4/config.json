@@ -1617,7 +1617,7 @@
         "MEDIUM": "layout_19",
         "SMALL": "layout_30"
       },
-      "label": "View"
+      "label": "Trace"
     },
     "view_2": {
       "id": "view_2",
@@ -1626,7 +1626,7 @@
         "MEDIUM": "layout_20",
         "SMALL": "layout_31"
       },
-      "label": "View 2"
+      "label": "Edit"
     },
     "view_3": {
       "id": "view_3",
@@ -1635,7 +1635,7 @@
         "MEDIUM": "layout_21",
         "SMALL": "layout_32"
       },
-      "label": "View 3"
+      "label": "Add Data"
     }
   },
   "sections": {
@@ -1675,7 +1675,7 @@
       }
     }
   },
-  "publishTimestamp": 1797438461720,
+  "publishTimestamp": 1797439815158,
   "attributes": {
     "portalUrl": "https://justrightenginee.maps.arcgis.com",
     "isWebTier": false,
@@ -1686,7 +1686,7 @@
     "type": "Web Experience",
     "thumbnail": null
   },
-  "timestamp": 1797438343057,
+  "timestamp": 1797439810356,
   "sharedThemeVariables": null,
   "mainLocale": "en",
   "dataSources": {
@@ -1696,6 +1696,19 @@
       "sourceLabel": "Schema_CAD",
       "itemId": "d38ad330b1ca437d9983f8f082b092fb",
       "portalUrl": "https://justrightenginee.maps.arcgis.com"
+    }
+  },
+  "historyLabels": {
+    "views": {
+      "view_1": [
+        "View"
+      ],
+      "view_2": [
+        "View 2"
+      ],
+      "view_3": [
+        "View 3"
+      ]
     }
   }
 }

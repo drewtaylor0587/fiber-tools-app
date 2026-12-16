@@ -1618,7 +1618,7 @@
         "MEDIUM": "layout_19",
         "SMALL": "layout_30"
       },
-      "label": "View"
+      "label": "Trace"
     },
     "view_2": {
       "id": "view_2",
@@ -1627,7 +1627,7 @@
         "MEDIUM": "layout_20",
         "SMALL": "layout_31"
       },
-      "label": "View 2"
+      "label": "Edit"
     },
     "view_3": {
       "id": "view_3",
@@ -1636,7 +1636,7 @@
         "MEDIUM": "layout_21",
         "SMALL": "layout_32"
       },
-      "label": "View 3"
+      "label": "Add Data"
     }
   },
   "sections": {
@@ -1680,7 +1680,7 @@
   "attributes": {
     "portalUrl": "https://justrightenginee.maps.arcgis.com"
   },
-  "timestamp": 1797438343057,
+  "timestamp": 1797439810356,
   "sharedThemeVariables": null,
   "mainLocale": "en",
   "dataSources": {
