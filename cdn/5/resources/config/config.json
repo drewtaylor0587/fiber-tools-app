@@ -176,7 +176,6 @@
     "layout_2": {
       "type": "ROW",
       "order": [
-        "1",
         "0"
       ],
       "content": {
@@ -184,10 +183,9 @@
           "type": "WIDGET",
           "bbox": {
             "left": 0,
-            "width": 4,
+            "width": 12,
             "height": "30px"
           },
-          "widgetId": "widget_3",
           "setting": {
             "autoProps": {
               "height": "CUSTOM"
@@ -197,24 +195,8 @@
             "style": {
               "alignSelf": "center"
             }
-          }
-        },
-        "1": {
-          "type": "WIDGET",
-          "bbox": {
-            "left": 4,
-            "width": 8,
-            "height": "30px"
           },
-          "widgetId": "widget_4",
-          "setting": {
-            "autoProps": {
-              "height": "AUTO"
-            },
-            "style": {
-              "alignSelf": "center"
-            }
-          }
+          "widgetId": "widget_45"
         }
       },
       "label": "Default"
@@ -540,7 +522,6 @@
             "width": 4,
             "height": "30px"
           },
-          "widgetId": "widget_3",
           "setting": {
             "autoProps": {
               "height": "CUSTOM"
@@ -559,7 +540,6 @@
             "width": 8,
             "height": "30px"
           },
-          "widgetId": "widget_4",
           "setting": {
             "autoProps": {
               "height": "AUTO"
@@ -896,7 +876,6 @@
             "width": 3,
             "height": "32.00px"
           },
-          "widgetId": "widget_3",
           "setting": {
             "autoProps": {
               "height": "CUSTOM"
@@ -915,7 +894,6 @@
             "width": 9,
             "height": "30px"
           },
-          "widgetId": "widget_4",
           "setting": {
             "autoProps": {
               "height": "AUTO"
@@ -1148,42 +1126,11 @@
       },
       "label": "Row"
     },
-    "widget_3": {
-      "uri": "widgets/common/image/",
-      "version": "1.21.0",
-      "config": {
-        "functionConfig": {
-          "altText": "",
-          "toolTip": "",
-          "linkParam": {},
-          "scale": "Fit",
-          "imageParam": {},
-          "imageDisplayQualityMode": "ORIGINAL"
-        },
-        "styleConfig": {}
-      },
-      "id": "widget_3",
-      "label": "Image"
-    },
-    "widget_4": {
-      "uri": "widgets/common/text/",
-      "version": "1.21.0",
-      "config": {
-        "text": "<p><br></p>",
-        "placeholder": "<p><strong style=\"font-size: 22px;\">Logo</strong></p>",
-        "style": {
-          "verticalAlign": "start",
-          "wrap": true
-        }
-      },
-      "id": "widget_4",
-      "label": "Text"
-    },
     "widget_5": {
       "uri": "widgets/common/text/",
       "version": "1.21.0",
       "config": {
-        "text": "<h5>Fiber Trace</h5>",
+        "text": "<h5>Design Tools</h5>",
         "placeholder": "<h5>Double click to edit text</h5>",
         "style": {
           "verticalAlign": "start",
@@ -1607,6 +1554,36 @@
         ]
       },
       "id": "widget_44"
+    },
+    "widget_45": {
+      "uri": "widgets/common/image/",
+      "version": "1.21.0",
+      "label": "Image",
+      "config": {
+        "functionConfig": {
+          "altText": "",
+          "toolTip": "",
+          "linkParam": {},
+          "scale": "Fit",
+          "imageParam": {
+            "url": "${appResourceUrl}/images/widget_45/1797456967562.png",
+            "originalUrl": "${appResourceUrl}/images/widget_45/1797456967562.png",
+            "fileName": "1797456967562.png",
+            "originalName": "TaylorD_Designs_logo_wide.png",
+            "imgSourceType": "BY_UPLOAD",
+            "fileFormat": "image/png",
+            "originalId": "1797456967562",
+            "originalWidth": 1027,
+            "originalHeight": 481
+          },
+          "imageDisplayQualityMode": "ORIGINAL",
+          "imgSourceType": "",
+          "srcExpression": null,
+          "imageFillMode": "FIT"
+        },
+        "styleConfig": {}
+      },
+      "id": "widget_45"
     }
   },
   "widgetsManifest": {},
@@ -1680,7 +1657,7 @@
   "attributes": {
     "portalUrl": "https://justrightenginee.maps.arcgis.com"
   },
-  "timestamp": 1797439810356,
+  "timestamp": 1797457179217,
   "sharedThemeVariables": null,
   "mainLocale": "en",
   "dataSources": {

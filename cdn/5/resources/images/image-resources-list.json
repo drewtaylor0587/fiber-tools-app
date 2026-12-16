@@ -1,0 +1,28 @@
+{
+  "1797456818796": {
+    "originalName": "TaylorD_Designs_logo_stacked.png",
+    "fileName": "1797456818796.png",
+    "size": 126931,
+    "url": "${appResourceUrl}/images/widget_3/1797456818796.png",
+    "created": 1797456818796,
+    "resourcesPrefix": "images/widget_3",
+    "referredIds": [],
+    "originId": "1797456818796",
+    "fileFormat": "image/png",
+    "originalWidth": 732,
+    "originalHeight": 1167
+  },
+  "1797456967562": {
+    "originalName": "TaylorD_Designs_logo_wide.png",
+    "fileName": "1797456967562.png",
+    "size": 96722,
+    "url": "${appResourceUrl}/images/widget_45/1797456967562.png",
+    "created": 1797456967562,
+    "resourcesPrefix": "images/widget_45",
+    "referredIds": [],
+    "originId": "1797456967562",
+    "fileFormat": "image/png",
+    "originalWidth": 1027,
+    "originalHeight": 481
+  }
+}
