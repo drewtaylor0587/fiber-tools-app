@@ -1,0 +1,22 @@
+{
+  "name": "fiber-tools",
+  "label": "Fiber Tools",
+  "type": "widget",
+  "version": "1.21.0",
+  "exbVersion": "1.21.0",
+  "author": "Andrew",
+  "description": "Fiber design editing tools: trace along an existing line into a target layer, with more tools to come.",
+  "copyright": "",
+  "license": "",
+  "properties": {},
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 360,
+    "height": 640
+  },
+  "dependency": [
+    "jimu-arcgis"
+  ]
+}
