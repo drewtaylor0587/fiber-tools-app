@@ -1652,7 +1652,7 @@
       }
     }
   },
-  "publishTimestamp": 1797609254618,
+  "publishTimestamp": 1797613824824,
   "attributes": {
     "portalUrl": "https://justrightenginee.maps.arcgis.com",
     "isWebTier": false,
@@ -1663,7 +1663,7 @@
     "type": "Web Experience",
     "thumbnail": null
   },
-  "timestamp": 1797609250376,
+  "timestamp": 1797613822038,
   "sharedThemeVariables": null,
   "mainLocale": "en",
   "dataSources": {
